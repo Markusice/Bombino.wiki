@@ -36,7 +36,7 @@ Az alapjáték komplexitása 2 egység. A projekt komplexitása eléri az 5 egys
 
 ### Felhasználói történetek
 
-* [Felhasználói történetek](https://szofttech.inf.elte.hu/szofttech-c-2024/group-04/bombino/-/wikis/Felhaszn%C3%A1l%C3%B3i-t%C3%B6rt%C3%A9netek)
+* [Felhasználói történetek](https://github.com/Markusice/Bombino/wiki/Felhaszn%C3%A1l%C3%B3i-t%C3%B6rt%C3%A9netek)
 
 ## Szoftvertervezés
 
