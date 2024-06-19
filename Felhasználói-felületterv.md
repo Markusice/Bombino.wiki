@@ -4,47 +4,47 @@
 
 ## Kezdőképernyő
 
-![StartingScreen](https://imgur.com/mc9dD8S)
+![StartingScreen](https://i.imgur.com/mc9dD8S.png)
 
 ## Játék menüje
 
-![PlayTab](https://imgur.com/nw9ZVoD)
+![PlayTab](https://i.imgur.com/nw9ZVoD.png)
 
 ## Beállításképernyő
 
-![SettingsTab](https://imgur.com/ilAWaJP)
+![SettingsTab](https://i.imgur.com/ilAWaJP.png)
 
 ## Új játék kezdése
 
-![PlayersTab](https://imgur.com/jPtua1d)
+![PlayersTab](https://i.imgur.com/jPtua1d.png)
 
 ## Játék betöltése
 
-![LoadGame](https://imgur.com/rVE1Vsv)
+![LoadGame](https://i.imgur.com/rVE1Vsv.png)
 
 ## Játéktérkép választása
 
-![MapTab](https://imgur.com/FkNDCjO)
+![MapTab](https://i.imgur.com/FkNDCjO.png)
 
 ## Játszmák megadása
 
-![RoundsTab](https://imgur.com/TB5tIfa)
+![RoundsTab](https://i.imgur.com/TB5tIfa.png)
 
 ## Játék közbeni felület
 
-![GameInProgress](https://imgur.com/O48xsby)
+![GameInProgress](https://i.imgur.com/O48xsby.png)
 
 ## Megállított játék
 
-![PausedGame](https://imgur.com/mu3xM2w)
+![PausedGame](https://i.imgur.com/mu3xM2w.png)
 
 ## Játszmák végi statisztika
 
-![RoundStats](https://imgur.com/rAej4E6)
+![RoundStats](https://i.imgur.com/rAej4E6.png)
 
 ## Játék vége képernyő
 
-![GameOver](https://imgur.com/FNC6QzE)
+![GameOver](https://i.imgur.com/FNC6QzE.png)
 
 ## Végleges menü dizájn
 
