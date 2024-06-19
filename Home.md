@@ -16,23 +16,23 @@ Az alapjáték komplexitása 2 egység. A projekt komplexitása eléri az 5 egys
 
 ## Megvalósíthatósági elemzés
 
-* [Megvalósíthatósági elemzés](https://szofttech.inf.elte.hu/szofttech-c-2024/group-04/bombino/-/wikis/Megval%C3%B3s%C3%ADthat%C3%B3s%C3%A1gi-elemz%C3%A9s)
+* [Megvalósíthatósági elemzés](https://github.com/Markusice/Bombino/wiki/Megval%C3%B3s%C3%ADthat%C3%B3s%C3%A1gi-elemz%C3%A9s)
 
 ## Specifikáció
 
 ### Funkcionális specifikáció
 
-* [Funkcionális specifikáció](https://szofttech.inf.elte.hu/szofttech-c-2024/group-04/bombino/-/wikis/Funkcion%C3%A1lis-specifik%C3%A1ci%C3%B3)
+* [Funkcionális specifikáció](https://github.com/Markusice/Bombino/wiki/Funkcion%C3%A1lis-specifik%C3%A1ci%C3%B3)
 
 ### Nem funkcionális specifikáció
 
-* [Nem funkcionális specifikáció](https://szofttech.inf.elte.hu/szofttech-c-2024/group-04/bombino/-/wikis/Nem-funkcion%C3%A1lis-specifik%C3%A1ci%C3%B3)
+* [Nem funkcionális specifikáció](https://github.com/Markusice/Bombino/wiki/Nem-funkcion%C3%A1lis-specifik%C3%A1ci%C3%B3)
 
 ## Követelményelemzés
 
 ### Használati eset diagram
 
-* [Használati eset diagram](https://szofttech.inf.elte.hu/szofttech-c-2024/group-04/bombino/-/wikis/Haszn%C3%A1lati-eset-diagram)
+* [Használati eset diagram](https://github.com/Markusice/Bombino/wiki/Haszn%C3%A1lati-eset-diagram)
 
 ### Felhasználói történetek
 
@@ -42,11 +42,11 @@ Az alapjáték komplexitása 2 egység. A projekt komplexitása eléri az 5 egys
 
 ### Osztálydiagram
 
-* [Osztálydiagram](https://szofttech.inf.elte.hu/szofttech-c-2024/group-04/bombino/-/wikis/Oszt%C3%A1lydiagram)
+* [Osztálydiagram](https://github.com/Markusice/Bombino/wiki/Oszt%C3%A1lydiagram)
 
 ### Felhasználói felületterv
 
-* [Felhasználói felületterv](https://szofttech.inf.elte.hu/szofttech-c-2024/group-04/bombino/-/wikis/Felhaszn%C3%A1l%C3%B3i-fel%C3%BCletterv) ([Figma](https://www.figma.com/file/DOmhfkWZRYyCtZsWgmKfde/Bombino?type=design&node-id=0%3A1&mode=design&t=TMjbF7VddNZpJUqg-1) terv)
+* [Felhasználói felületterv](https://github.com/Markusice/Bombino/wiki/Felhaszn%C3%A1l%C3%B3i-fel%C3%BCletterv) ([Figma](https://www.figma.com/file/DOmhfkWZRYyCtZsWgmKfde/Bombino?type=design&node-id=0%3A1&mode=design&t=TMjbF7VddNZpJUqg-1) terv)
 
 ## Készítette
 
